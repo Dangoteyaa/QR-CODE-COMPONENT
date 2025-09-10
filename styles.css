@@ -13,8 +13,21 @@ img {
 }
 
 div {
-width: 300px;
+width: 200px;
+height:400px;
 margin:auto;
-padding-top: 200px;
+padding-top: 15px;
+padding-bottom: 10px;
+padding-right: 30px;
+padding-left:30px;
+background-color: hsl(0, 0%, 100%);
+text-align: center;
+
 }
+
+
+p.heading {
+    font-weight: 300;
+}
+
 
