@@ -4,8 +4,8 @@ body {
 }
 
 img {
-    width: 200px;
-    height: 200px;
+    width: 220px;
+    height: 210px;
     border-radius:10px;
     /*display: block;
     margin-left: auto;
@@ -15,21 +15,24 @@ img {
 
 div {
 width: 200px;
-height:350px;
+height:400px;
 margin:auto;
 margin-top: 150px;
-padding-top: 15px;
+padding-top: 20px;
 padding-bottom: 10px;
-padding-right: 20px;
+padding-right: 40px;
 padding-left:20px;
 background-color: hsl(0, 0%, 100%);
 text-align: center;
+border-radius:10px;
 
 }
 
 
-p.heading {
-    font-weight: 300;
+p {
+    font-family: Outfit;
 }
+
+
 
 
